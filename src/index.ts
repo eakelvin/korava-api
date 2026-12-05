@@ -4,6 +4,7 @@ import cors from 'cors';
 import { checkDatabaseConnection } from './db.js';
 import authRouter from './routes/auth.js';
 import contactsRouter from './routes/contacts.js';
+import contentRouter from './routes/content.js';
 
 const app = express();
 const PORT = Number(process.env.PORT) || 4000;
@@ -23,6 +24,7 @@ app.get('/health', async (_req, res) => {
 
 app.use('/auth', authRouter);
 app.use('/contacts', contactsRouter);
+app.use('/content', contentRouter);
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);

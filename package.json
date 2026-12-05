@@ -8,7 +8,12 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "db:migrate": "tsx src/db/migrate.ts",
-    "db:seed-admin": "tsx src/db/seed-admin.ts"
+    "db:seed-admin": "tsx src/db/seed-admin.ts",
+    "db:seed-site": "tsx src/db/seed-site.ts",
+    "db:seed-about": "tsx src/db/seed-about.ts",
+    "db:seed-founder": "tsx src/db/seed-founder.ts",
+    "db:seed-articles": "tsx src/db/seed-articles.ts",
+    "db:seed-content": "npm run db:seed-site && npm run db:seed-about && npm run db:seed-founder && npm run db:seed-articles"
   },
   "keywords": [],
   "author": "",
